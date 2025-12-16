@@ -114,7 +114,7 @@ def servo_control():
     # Ensure angle is within range
     angle = max(0, min(180, angle))
     
-    print(f"Servo {servo_id}: {angle}°")
+    print(f"Servo {servo_id}: {angle}Â°")
     # Here you would send PWM signal to servo
     # Example with RPi.GPIO:
     # servo_pwm[servo_id].ChangeDutyCycle(angle_to_duty_cycle(angle))

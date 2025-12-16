@@ -125,17 +125,23 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    color: white;
 }
 
 .servo-reset-compact svg {
     width: 16px;
     height: 16px;
     stroke: white;
+    transition: transform 0.5s ease;
 }
 
 .servo-reset-compact:hover {
     background: #d97706;
     transform: scale(1.1);
+}
+
+.servo-reset-compact:active {
+    transform: scale(0.95);
 }
 
 .servo-compact {
@@ -288,7 +294,7 @@ body {
 .joystick-overlay {
     position: fixed;
     bottom: 30px;
-    right: 300px;
+    right: 10%;  /* Moved 10% from right edge */
     z-index: 100;
 }
 
@@ -373,7 +379,7 @@ body {
     
     .movement-controls {
         bottom: 20px;
-        left: 20px;
+        left: 5%;  /* Adjusted for mobile */
     }
     
     .dpad {
@@ -394,7 +400,7 @@ body {
     
     .joystick-overlay {
         bottom: 20px;
-        right: 20px;
+        right: 5%;  /* Adjusted for mobile */
     }
     
     .joystick-area-compact {
