@@ -7,7 +7,7 @@ let joystickPosition = { x: 0, y: 0 };
 let currentCommand = 'stop';
 
 // DOM Elements
-const controlButtons = document.querySelectorAll('.control-btn');
+const controlButtons = document.querySelectorAll('.dpad-btn');
 const joystickArea = document.getElementById('joystick-area');
 const joystickStick = document.getElementById('joystick-stick');
 const joystickX = document.getElementById('joystick-x');
